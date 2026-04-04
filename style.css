@@ -1,0 +1,407 @@
+:root {
+  --bg-color: #f7f7f7;
+  --surface: #ffffff;
+  --text-main: #000000;
+  --accent-pink: #dfb2b8; /* Retained from the Nothing phone case style */
+  --accent-red: #da291c;
+  --border-color: #1a1a1a;
+}
+
+body {
+  font-family:
+    "Libre Franklin", "Franklin Gothic Medium", "Franklin Gothic",
+    "ITC Franklin Gothic", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  text-transform: uppercase;
+}
+
+/* The signature Nothing dotted background */
+.dotted-bg {
+  background-image: radial-gradient(#a0a0a0 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+  background-position: 0 0;
+}
+
+.font-dot {
+  font-family:
+    "Libre Franklin", "Franklin Gothic Medium", "Franklin Gothic", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+/* Hardware-like component styling */
+.hardware-panel {
+  background-color: var(--surface);
+  border: 2px solid var(--text-main);
+  border-radius: 24px;
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.hardware-panel:hover {
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  transform: translate(-2px, -2px);
+}
+
+/* Decorative "screws" or cutouts */
+.screw {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: transparent;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+}
+
+.screw.tl {
+  top: 12px;
+  left: 12px;
+}
+.screw.tr {
+  top: 12px;
+  right: 12px;
+}
+.screw.bl {
+  bottom: 12px;
+  left: 12px;
+}
+.screw.br {
+  bottom: 12px;
+  right: 12px;
+}
+
+.hardware-btn {
+  background: transparent;
+  border: 2px solid var(--text-main);
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  font-weight: 700;
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.hardware-btn:hover {
+  background-color: var(--text-main);
+  color: var(--surface);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.hardware-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.hardware-btn.primary {
+  background-color: var(--accent-pink);
+  border-color: var(--text-main);
+  color: var(--text-main);
+}
+
+.hardware-btn.primary:hover {
+  background-color: var(--text-main);
+  color: var(--accent-pink);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-left: 2px solid var(--text-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-main);
+}
+
+.nav-item {
+  transition: all 0.2s;
+  position: relative;
+}
+.nav-item::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent-red);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.nav-item:hover {
+  color: var(--accent-red);
+  transform: translateX(4px);
+}
+.nav-item:hover::before,
+.nav-item.active::before {
+  opacity: 1;
+}
+.nav-item.active {
+  font-weight: bold;
+}
+
+/* Top Notification Bar */
+.marquee-container {
+  border-bottom: 2px solid var(--text-main);
+  background-color: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 2rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  z-index: 50;
+}
+
+/* Swipe Card specific styling */
+.swipe-card {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(0, 0, 0, 0.05) 10px,
+    rgba(0, 0, 0, 0.05) 20px
+  );
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.changelog-shell {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(223, 178, 184, 0.45), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(218, 41, 28, 0.08), transparent 24%),
+    var(--surface);
+}
+
+.changelog-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 2px solid var(--text-main);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 1);
+}
+
+.changelog-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bubble-card {
+  grid-column: span 4;
+  position: relative;
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid var(--text-main);
+  border-radius: 30px;
+  padding: 1.15rem;
+  box-shadow: 5px 6px 0 rgba(0, 0, 0, 1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bubble-card:hover {
+  transform: translateY(-4px) rotate(0deg);
+  box-shadow: 8px 10px 0 rgba(0, 0, 0, 1);
+}
+
+.bubble-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 18px -10px auto;
+  width: 26px;
+  height: 26px;
+  background: #fff;
+  border-right: 2px solid var(--text-main);
+  border-bottom: 2px solid var(--text-main);
+  transform: rotate(35deg);
+  border-bottom-right-radius: 12px;
+}
+
+.bubble-card-lg {
+  grid-column: span 6;
+}
+
+.bubble-tag {
+  display: inline-block;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent-pink);
+  border: 2px solid var(--text-main);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.8rem;
+}
+
+.bubble-title {
+  font-family: "Libre Franklin", "Franklin Gothic Medium", "Franklin Gothic", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 900;
+  margin: 0 0 0.75rem;
+}
+
+.bubble-list {
+  margin: 0;
+  padding-left: 1rem;
+  text-transform: none;
+  letter-spacing: normal;
+  color: #444;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.bubble-list li + li {
+  margin-top: 0.4rem;
+}
+
+.rotate-neg { transform: rotate(-1.4deg); }
+.rotate-pos { transform: rotate(1.2deg); }
+.rotate-soft { transform: rotate(0.7deg); }
+.rotate-neg-soft { transform: rotate(-0.8deg); }
+.rotate-pos-soft { transform: rotate(0.8deg); }
+
+@media (max-width: 1100px) {
+  .sidebar-panel {
+    width: 15rem;
+  }
+
+  .changelog-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .bubble-card,
+  .bubble-card-lg {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 820px) {
+  body {
+    overflow: auto;
+    height: auto;
+  }
+
+  .app-shell {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .sidebar-panel {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 2px solid var(--text-main);
+    padding: 1rem;
+    gap: 1.25rem;
+  }
+
+  .sidebar-panel nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .nav-item {
+    border: 2px solid var(--text-main);
+    border-radius: 18px;
+    padding: 0.85rem 0.9rem;
+    background: rgba(255,255,255,0.92);
+    transform: none !important;
+  }
+
+  .nav-item::before {
+    display: none;
+  }
+
+  .main-panel {
+    overflow: visible;
+  }
+
+  .changelog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bubble-card,
+  .bubble-card-lg {
+    grid-column: span 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .marquee-container {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.7rem;
+    gap: 0.5rem;
+    height: auto;
+    min-height: 2.75rem;
+  }
+
+  .marquee-container > div {
+    gap: 0.65rem;
+  }
+
+  .hardware-panel {
+    border-radius: 22px;
+  }
+
+  .hardware-btn,
+  .bubble-tag,
+  .nav-item {
+    min-height: 48px;
+  }
+
+  .bubble-card {
+    padding: 1rem;
+    border-radius: 26px;
+  }
+
+  .bubble-title {
+    font-size: 1rem;
+  }
+
+  .bubble-list {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

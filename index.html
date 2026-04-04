@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HEARTSYNC (R) - Tech Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Phosphor Icons for sharp, technical icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Google Fonts: Libre Franklin (Franklin Gothic web equivalent) -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dotted-bg flex flex-col h-screen">
+    <!-- Top Promo Bar -->
+    <div class="marquee-container w-full h-10 fixed top-0 left-0 right-0">
+      <div class="flex gap-8 items-center">
+        <span class="font-dot text-lg">ASC </span>
+        <div class="w-2 h-2 bg-black rounded-full"></div>
+        <span>PORTFOLIO</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#" class="underline hover:text-red-600">GITHUB REPO</a>
+        <button class="hover:text-red-600"><i class="ph ph-x"></i></button>
+      </div>
+    </div>
+
+    <div class="app-shell flex h-full w-full pt-10">
+      <!-- Sidebar -->
+      <aside
+        class="sidebar-panel w-64 bg-white/90 backdrop-blur-md border-r-2 border-black flex flex-col justify-between p-6 z-10 shrink-0 overflow-y-auto"
+      >
+        <div>
+          <!-- Brand -->
+          <div class="flex items-center gap-3 mb-10 mt-4">
+            <div
+              class="w-10 h-10 border-2 border-black flex items-center justify-center relative bg-black text-white rounded-lg"
+            >
+              <i class="ph-fill ph-heart text-2xl text-[#dfb2b8]"></i>
+              <div
+                class="absolute -top-1.5 -right-1.5 w-3 h-3 bg-red-600 border-2 border-white rounded-full"
+              ></div>
+            </div>
+            <div>
+              <span
+                class="font-dot text-xl font-bold tracking-widest block leading-none"
+                >ASC</span
+              >
+              <span class="text-[10px] text-gray-500 font-bold tracking-widest"
+                >DATING_APP_V1</span
+              >
+            </div>
+          </div>
+
+          <!-- Main Nav -->
+          <nav
+            class="flex flex-col gap-5 text-sm font-medium tracking-wider mb-12"
+          >
+            <a href="#" class="nav-item active flex items-center gap-3">
+              <i class="ph ph-cpu text-xl"></i> OVERVIEW
+            </a>
+            <a href="#" class="nav-item flex items-center gap-3">
+              <i class="ph ph-atom text-xl"></i> FRONTEND UI
+            </a>
+            <a href="#" class="nav-item flex items-center gap-3">
+              <i class="ph ph-server text-xl"></i> BACKEND API
+            </a>
+            <a href="#" class="nav-item flex items-center gap-3">
+              <i class="ph ph-database text-xl"></i> DATABASE
+            </a>
+            <a href="#" class="nav-item flex items-center gap-3">
+              <i class="ph ph-git-merge text-xl"></i> ARCHITECTURE
+            </a>
+          </nav>
+
+          <!-- Core Stack Highlights -->
+          <div>
+            <h4
+              class="text-xs font-bold text-gray-400 mb-4 flex items-center gap-2"
+            >
+              <div class="w-1 h-1 bg-gray-400 rounded-full"></div>
+              TECH STACK
+            </h4>
+            <div class="flex flex-col gap-4 text-xs">
+              <span
+                class="flex items-center justify-between border-b-2 border-black/10 pb-2"
+              >
+                <span class="flex items-center gap-2"
+                  ><i class="ph-fill ph-check-circle text-green-600"></i>
+                  REACT.JS</span
+                >
+                <span class="font-mono text-[10px] bg-black text-white px-1"
+                  >v18</span
+                >
+              </span>
+              <span
+                class="flex items-center justify-between border-b-2 border-black/10 pb-2"
+              >
+                <span class="flex items-center gap-2"
+                  ><i class="ph-fill ph-check-circle text-green-600"></i>
+                  DJANGO</span
+                >
+                <span class="font-mono text-[10px] bg-black text-white px-1"
+                  >v4.2</span
+                >
+              </span>
+              <span
+                class="flex items-center justify-between border-b-2 border-black/10 pb-2"
+              >
+                <span class="flex items-center gap-2"
+                  ><i class="ph-fill ph-check-circle text-green-600"></i>
+                  MONGODB</span
+                >
+                <span class="font-mono text-[10px] bg-black text-white px-1"
+                  >v6.0</span
+                >
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deployment -->
+        <div class="mt-8 flex flex-col gap-3 border-t-2 border-black pt-6">
+          <button
+            class="hardware-btn primary w-full py-3 text-sm font-bold flex items-center justify-center gap-2"
+          >
+            <i class="ph-bold ph-rocket-launch"></i> VIEW LIVE DEMO
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-panel flex-1 p-4 sm:p-6 md:p-12 overflow-y-auto relative z-0">
+        <div class="max-w-5xl mx-auto">
+          <!-- Hero Banner -->
+          <div
+            class="hardware-panel bg-[#dfb2b8] p-8 md:p-12 mb-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden group"
+          >
+            <div class="screw tl"></div>
+            <div class="screw tr"></div>
+            <div class="screw bl"></div>
+            <div class="screw br"></div>
+
+            <!-- Decorative hardware elements inside banner -->
+            <div class="absolute top-6 right-8 flex gap-2">
+              <div
+                class="w-3 h-8 border-2 border-black rounded-full opacity-30"
+              ></div>
+              <div
+                class="w-3 h-8 border-2 border-black rounded-full opacity-30"
+              ></div>
+            </div>
+            <div
+              class="absolute -bottom-24 -right-10 w-64 h-64 border-2 border-black/20 rounded-full flex items-center justify-center"
+            >
+              <div class="w-48 h-48 border border-black/20 rounded-full"></div>
+            </div>
+
+            <div class="relative z-10 md:w-1/2">
+              <div
+                class="inline-block bg-black text-white font-dot text-xs px-2 py-1 mb-4"
+              >
+                SYS.MOD // DATING_APP_V1
+              </div>
+              <h1
+                class="font-dot text-4xl md:text-5xl lg:text-6xl tracking-tight mb-4 leading-none"
+              >
+                NEXT-GEN <br />MATCHMAKING <br />PLATFORM
+              </h1>
+              <p
+                class="text-sm md:text-base text-black/80 mb-8 lowercase normal-case tracking-normal font-medium bg-white/30 p-4 border-l-4 border-black"
+              >
+                A highly scalable dating application built to handle
+                high-concurrency swiping, real-time messaging, and geospatial
+                queries.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <button
+                  class="hardware-btn bg-white px-6 py-3 flex items-center gap-2 text-sm"
+                >
+                  <i class="ph-bold ph-code"></i> ARCHITECTURE DOCS
+                </button>
+              </div>
+            </div>
+
+            <!-- Mock Phone UI Area -->
+            <div
+              class="relative z-10 md:w-1/3 w-full aspect-[9/16] bg-white border-4 border-black rounded-[2rem] p-3 flex flex-col shadow-[8px_8px_0px_0px_rgba(0,0,0,0.2)]"
+            >
+              <!-- Notch -->
+              <div
+                class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-black rounded-b-xl z-20"
+              ></div>
+
+              <!-- Screen -->
+              <div
+                class="flex-1 border-2 border-black rounded-2xl overflow-hidden bg-gray-100 flex flex-col relative swipe-card"
+              >
+                <!-- Mock Profile -->
+                <div
+                  class="m-4 flex-1 bg-white border-2 border-black rounded-xl p-4 flex flex-col justify-end relative shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]"
+                >
+                  <div
+                    class="absolute top-4 right-4 bg-black text-[#dfb2b8] text-[10px] font-dot px-2 py-1"
+                  >
+                    2 MILES AWAY
+                  </div>
+                  <div
+                    class="w-full h-1/2 border-2 border-black mb-4 bg-gray-200 flex items-center justify-center"
+                  >
+                    <i class="ph ph-user text-4xl text-gray-400"></i>
+                  </div>
+                  <h3
+                    class="font-dot text-2xl font-bold border-b-2 border-black pb-1 mb-2"
+                  >
+                    USER_01, 28
+                  </h3>
+                  <div class="flex gap-2">
+                    <span class="text-[8px] border border-black px-1"
+                      >COFFEE</span
+                    >
+                    <span class="text-[8px] border border-black px-1"
+                      >TECH</span
+                    >
+                  </div>
+                </div>
+
+                <!-- Mock Controls -->
+                <div class="h-20 flex items-center justify-center gap-4 pb-4">
+                  <div
+                    class="w-12 h-12 rounded-full border-2 border-black flex items-center justify-center bg-white shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:bg-black hover:text-white cursor-pointer transition-colors"
+                  >
+                    <i class="ph-bold ph-x text-xl"></i>
+                  </div>
+                  <div
+                    class="w-14 h-14 rounded-full border-2 border-black flex items-center justify-center bg-[#dfb2b8] shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:bg-black hover:text-[#dfb2b8] cursor-pointer transition-colors"
+                  >
+                    <i class="ph-fill ph-heart text-2xl"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <section class="mb-12">
+            <div class="flex items-center gap-4 mb-6">
+              <h2
+                class="font-dot text-2xl font-bold bg-black text-white px-4 py-2 inline-block"
+              >
+                FEATURE CHANGELOG
+              </h2>
+              <div class="flex-1 h-[2px] bg-black"></div>
+            </div>
+
+            <div class="changelog-shell hardware-panel p-5 md:p-8 bg-white/95">
+              <div class="screw tl"></div>
+              <div class="screw tr"></div>
+              <div class="screw bl"></div>
+              <div class="screw br"></div>
+
+              <div class="changelog-intro mb-6">
+                <span class="changelog-badge">LATEST UI LOG</span>
+                <h3 class="font-dot text-2xl md:text-3xl mt-3 mb-3">WOBBLY. BUBBLY. PHONE-FIRST.</h3>
+                <p class="text-sm md:text-base normal-case tracking-normal text-gray-700 max-w-3xl">
+                  Updated the HEARTSYNC feature list into a softer mobile-ready changelog with stronger hierarchy,
+                  clearer scanning, and touch-friendly interactive blocks.
+                </p>
+              </div>
+
+              <div class="changelog-grid">
+                <article class="bubble-card bubble-card-lg rotate-neg">
+                  <span class="bubble-tag">Branding</span>
+                  <h4 class="bubble-title">Identity Layer</h4>
+                  <ul class="bubble-list">
+                    <li>Added signature software logo.</li>
+                    <li>Applied a basic color theme across core surfaces.</li>
+                    <li>Added app introduction for guidance and navigation suggestions.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card rotate-pos">
+                  <span class="bubble-tag">Auth</span>
+                  <h4 class="bubble-title">Access Portal</h4>
+                  <ul class="bubble-list">
+                    <li>Added sign-in and signup portal.</li>
+                    <li>Added structured input system for models and views.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card bubble-card-lg rotate-soft">
+                  <span class="bubble-tag">Dating Feed</span>
+                  <h4 class="bubble-title">Swipe Flow</h4>
+                  <ul class="bubble-list">
+                    <li>Swipe left for no and swipe right for yes.</li>
+                    <li>Super-like button placed at the mid-bottom.</li>
+                    <li>Cross button placed left of the star and check button placed right of the star.</li>
+                    <li>Scroll up to view profile details.</li>
+                    <li>Swipe is blocked while profile view is expanded.</li>
+                    <li>Scroll down to return to the feed.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card rotate-neg-soft">
+                  <span class="bubble-tag">Filters</span>
+                  <h4 class="bubble-title">Match Controls</h4>
+                  <ul class="bubble-list">
+                    <li>Basic filters: age, gender, distance.</li>
+                    <li>Advanced filters: zodiac sign, interest, religion, language.</li>
+                    <li>Added highlight button as a premium feature.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card rotate-pos-soft">
+                  <span class="bubble-tag">Navigation</span>
+                  <h4 class="bubble-title">Bottom Menu Bar</h4>
+                  <ul class="bubble-list">
+                    <li>Center: app icon for dating feed.</li>
+                    <li>Left-middle: minimized user profile access.</li>
+                    <li>Right-middle: chat box and likes access.</li>
+                    <li>Built as expandable for future additions.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card bubble-card-lg rotate-soft">
+                  <span class="bubble-tag">User Account</span>
+                  <h4 class="bubble-title">Profile Management</h4>
+                  <ul class="bubble-list">
+                    <li>Subscription screen for premium tiers such as Gold and Silver with pricing and features.</li>
+                    <li>FAQ button included.</li>
+                    <li>Profile starts in view mode for account inspection.</li>
+                    <li>Edit mode allows profile updates while DOB, name, affiliated email, phone number, and gender stay locked.</li>
+                    <li>Added plus icon in each box of a 3 by 3 photo grid to upload more images.</li>
+                    <li>Settings section includes basic and advanced controls with room for more modules.</li>
+                  </ul>
+                </article>
+
+                <article class="bubble-card bubble-card-lg rotate-neg-soft">
+                  <span class="bubble-tag">Chat + Likes</span>
+                  <h4 class="bubble-title">Social Activity Hub</h4>
+                  <ul class="bubble-list">
+                    <li>Added blurred profile bubbles showing who liked the user.</li>
+                    <li>Display logic uses five bubbles: first four profile photos and final bubble for remaining count.</li>
+                    <li>Added button for viewing the likes feed.</li>
+                    <li>Added chat sorting by name and most recent conversation.</li>
+                    <li>Added individual chat rows with profile picture bubbles.</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section Header -->
+          <div class="flex items-center gap-4 mb-8">
+            <h2
+              class="font-dot text-2xl font-bold bg-black text-white px-4 py-2 inline-block"
+            >
+              CORE INFRASTRUCTURE
+            </h2>
+            <div class="flex-1 h-[2px] bg-black"></div>
+          </div>
+
+          <!-- Tech Stack Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- React Card -->
+            <div
+              class="hardware-panel bg-white p-6 flex flex-col h-full hover:bg-gray-50"
+            >
+              <div class="screw tl"></div>
+              <div class="screw tr"></div>
+              <div class="screw bl"></div>
+              <div class="screw br"></div>
+
+              <div
+                class="w-12 h-12 border-2 border-black rounded-lg flex items-center justify-center mb-6 bg-[#dfb2b8]/20 text-black"
+              >
+                <i class="ph ph-atom text-3xl"></i>
+              </div>
+
+              <div
+                class="text-[10px] font-bold text-gray-400 tracking-widest mb-1"
+              >
+                CLIENT LAYER
+              </div>
+              <h3
+                class="font-dot text-xl font-bold mb-4 border-b-2 border-black pb-2"
+              >
+                REACT.JS SPA
+              </h3>
+
+              <ul
+                class="text-xs space-y-3 lowercase normal-case tracking-normal text-gray-600 flex-1"
+              >
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  State managed via Context API/Redux for seamless global user
+                  sessions.
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Smooth swipe gesture animations utilizing Framer Motion.
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Real-time UI updates via WebSocket connections for instant
+                  chat delivery.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Django Card -->
+            <div
+              class="hardware-panel bg-white p-6 flex flex-col h-full hover:bg-gray-50"
+            >
+              <div class="screw tl"></div>
+              <div class="screw tr"></div>
+              <div class="screw bl"></div>
+              <div class="screw br"></div>
+
+              <div
+                class="w-12 h-12 border-2 border-black rounded-lg flex items-center justify-center mb-6 bg-black text-white"
+              >
+                <i class="ph ph-server text-3xl"></i>
+              </div>
+
+              <div
+                class="text-[10px] font-bold text-gray-400 tracking-widest mb-1"
+              >
+                SERVER LOGIC
+              </div>
+              <h3
+                class="font-dot text-xl font-bold mb-4 border-b-2 border-black pb-2"
+              >
+                DJANGO API
+              </h3>
+
+              <ul
+                class="text-xs space-y-3 lowercase normal-case tracking-normal text-gray-600 flex-1"
+              >
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  RESTful endpoints constructed with Django REST Framework
+                  (DRF).
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Asynchronous matching logic processed via Celery background
+                  tasks.
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Django Channels powering secure, scalable WebSocket chat
+                  infrastructure.
+                </li>
+              </ul>
+            </div>
+
+            <!-- MongoDB Card -->
+            <div
+              class="hardware-panel bg-white p-6 flex flex-col h-full hover:bg-gray-50"
+            >
+              <div class="screw tl"></div>
+              <div class="screw tr"></div>
+              <div class="screw bl"></div>
+              <div class="screw br"></div>
+
+              <div
+                class="w-12 h-12 border-2 border-black rounded-lg flex items-center justify-center mb-6 bg-gray-200 text-black"
+              >
+                <i class="ph ph-database text-3xl"></i>
+              </div>
+
+              <div
+                class="text-[10px] font-bold text-gray-400 tracking-widest mb-1"
+              >
+                DATA LAYER
+              </div>
+              <h3
+                class="font-dot text-xl font-bold mb-4 border-b-2 border-black pb-2"
+              >
+                MONGODB
+              </h3>
+
+              <ul
+                class="text-xs space-y-3 lowercase normal-case tracking-normal text-gray-600 flex-1"
+              >
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Flexible NoSQL schemas to accommodate dynamic user profile
+                  attributes.
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Heavy utilization of 2dsphere indexes for ultra-fast $near
+                  geospatial queries.
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="ph-fill ph-caret-right text-black mt-0.5"></i>
+                  Scalable message storage architecture for chat history
+                  retrieval.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
